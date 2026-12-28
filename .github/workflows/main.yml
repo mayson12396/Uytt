@@ -39,12 +39,5 @@ jobs:
         with:
           projectPath: ${{ env.UNITY_PROJECT_PATH }}
           targetPlatform: Android
-          androidExportType: androidPackage   # produces a .apk; use androidAppBundle for a .aab instead
-          buildName: VRShooter
-
-      - name: Upload APK artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: VRShooter-apk
-          path: build/Android
-          retention-days: 14
+          androidExportType: androidPackage
+          
